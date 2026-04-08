@@ -6,7 +6,13 @@ import './App.css'
 //approved
 function App() {
   return (
-    <h2>Navbar added</h2>
+     <>
+      <h2>Navbar added</h2>
+
+      <footer style={{backgroundColor:"#222", color:"white", textAlign:"center", padding:"15px"}}>
+        <p>© 2026 My Website | Built by team-41-Himanshu-48-Himanshu-project</p>
+      </footer>
+    </>
   )
 }
 
